@@ -1,4 +1,3 @@
-import React from "react";
 import "./Home.css";
 import Secure from "../assets/icons/shield.svg";
 import clock from "../assets/icons/clock.svg";
