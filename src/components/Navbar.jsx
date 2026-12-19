@@ -1,15 +1,9 @@
 import "./Navbar.css";
+import profileIcon from "../assets/icons/profile.svg";
 
 function Navbar() {
   return (
     <header className="shop-header">
-      <div className="shop-promo">
-        <div className="shop-navbar-container">
-          <span className="shop-new-badge">NEW</span>
-          <span>Free shipping on orders above ₹499 | Easy 7-day returns</span>
-        </div>
-      </div>
-
       <nav className="shop-navbar" aria-label="Main navigation">
         <div className="shop-navbar-container shop-navbar-inner">
           <a className="shop-brand" href="/" aria-label="ShopKart home">
@@ -43,19 +37,10 @@ function Navbar() {
             </span>
           </a>
 
-          <details className="shop-category">
-            <summary className="shop-category-trigger">All Categories</summary>
-            <div className="shop-category-menu">
-              <a href="/products">All Products</a>
-              <a href="/products?category=clothing">Clothing</a>
-              <a href="/products?category=accessories">Accessories</a>
-            </div>
-          </details>
-
           <div className="shop-nav-links">
             <a href="/">Home</a>
             <a href="/products">Products</a>
-            <a href="/deals">Deals</a>
+            <a href="/#trending">Trending <span aria-hidden="true">🔥</span></a>
             <a href="/about">About Us</a>
             <a href="/contact">Contact</a>
           </div>
@@ -76,11 +61,6 @@ function Navbar() {
           </form>
 
           <div className="shop-nav-actions">
-            <a href="/wishlist" aria-label="Wishlist">
-              <svg viewBox="0 0 28 28" aria-hidden="true">
-                <path d="M23.5 5.8a6.1 6.1 0 0 0-8.6 0L14 6.7l-.9-.9a6.1 6.1 0 0 0-8.6 8.6l.9.9L14 24l8.6-8.7.9-.9a6.1 6.1 0 0 0 0-8.6Z" />
-              </svg>
-            </a>
             <a className="shop-cart" href="/cart" aria-label="Cart, 3 items">
               <svg viewBox="0 0 30 30" aria-hidden="true">
                 <path d="M3 5h3l3.1 15.2h14.2l3-11.1H7" />
@@ -89,6 +69,9 @@ function Navbar() {
                 <circle cx="22" cy="24" r="1.7" />
               </svg>
               <span className="shop-cart-count">3</span>
+            </a>
+            <a className="account-btn" href="/login" aria-label="My Account">
+              <img src={profileIcon} alt="" className="profile-icon" />
             </a>
           </div>
         </div>
